@@ -1,0 +1,3 @@
+Gani, Room: 103, Days: 4, Amount: 20000.0
+
+
